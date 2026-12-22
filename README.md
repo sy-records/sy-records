@@ -1,4 +1,4 @@
-<a href="https://github.com/sy-records"><img src="https://raw.githubusercontent.com/sy-records/staticfile/master/images/202601/cat.png" align="right" height="300"></a>
+<a href="https://github.com/sy-records"><img src="https://cdn.jsdelivr.net/gh/sy-records/staticfile@HEAD/images/202612/cat.jpg" align="right" height="300"></a>
 
 ### Hi there 👋
 
